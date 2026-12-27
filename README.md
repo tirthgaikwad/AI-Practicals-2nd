@@ -31,7 +31,11 @@ Technologies Used
 - Jupyter Notebook
 - VS Code
 - AI and Data Science Libraries
-Repository Structure
+
+
+## Repository Structure
+
+```text
 Artificial-Intelligence-Lab/
 │
 ├── Practical-01/
